@@ -57,7 +57,7 @@ export function DivanExperience() {
         </header>
         <div className="divan-composition">
           <figure className="divan-visual" aria-label="Uma balança ganha forma antes de apresentar Leidiane Nogueira">
-            <video className="divan-photo" src="/videos/WhatsApp Video 2026-11-17 at 07.38.44.mp4" poster="/images/Leidiane Perfil.png" controls playsInline preload="none" aria-label="Vídeo de Leidiane Nogueira" />
+            <video className="divan-photo" src="/videos/WhatsApp Video 2026-11-17 at 07.38.44.mp4" poster="/images/leidiane-perfil.webp" controls playsInline preload="none" aria-label="Vídeo de Leidiane Nogueira" />
             <svg className="divan-lines" viewBox="0 0 1536 1024" fill="none" aria-hidden="true">
               {contours.map((d) => <path key={d} d={d} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
