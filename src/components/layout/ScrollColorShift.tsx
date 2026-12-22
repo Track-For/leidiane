@@ -4,14 +4,14 @@ import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 
 const sagePalette = {
-  "--page": "#a8b2a1",
-  "--ink": "#292c27",
-  "--muted": "rgb(41 44 39 / 0.78)",
-  "--surface": "#f5f1eb",
+  "--page": "#fcfaf5",
+  "--ink": "#302b23",
+  "--muted": "rgb(48 43 35 / 0.78)",
+  "--surface": "#ffffff",
   "--surface-strong": "#ffffff",
-  "--line": "rgb(41 44 39 / 0.18)",
-  "--glass": "rgb(245 241 235 / 0.82)",
-  "--shadow": "rgb(41 44 39 / 0.18)",
+  "--line": "rgb(48 43 35 / 0.18)",
+  "--glass": "rgb(255 255 255 / 0.82)",
+  "--shadow": "rgb(48 43 35 / 0.18)",
 };
 
 export function ScrollColorShift() {

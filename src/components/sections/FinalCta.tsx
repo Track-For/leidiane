@@ -5,9 +5,9 @@ export function FinalCta() {
     <section className="final-cta">
       <div className="site-container final-cta__inner">
         <span className="final-cta__depth" aria-hidden="true" />
-        <h2>Você não precisa esperar ficar insustentável para pedir apoio</h2>
+        <h2>O próximo passo começa com uma conversa</h2>
         <ButtonLink href="#contato" showArrow>
-          Conversar com Viviane
+          Conversar com Leidiane
         </ButtonLink>
       </div>
     </section>

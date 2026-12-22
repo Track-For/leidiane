@@ -6,7 +6,7 @@ import { getConfiguredValue } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Privacidade",
-  description: "Aviso de privacidade do site de Viviane Barbosa.",
+  description: "Aviso de privacidade do site de Leidiane Nogueira.",
   alternates: {
     canonical: "/privacidade",
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   const professionalName = getConfiguredValue(profile.fullName) ?? profile.displayName;
-  const crp = getConfiguredValue(profile.crp);
+  const crp = getConfiguredValue(profile.oab);
   const email = getConfiguredValue(profileLinks.email);
 
   return (
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
           <h2>Dados informados por você</h2>
           <p>
             O formulário solicita nome, meio de contato e uma mensagem opcional. Não é necessário informar detalhes
-            clínicos ou dados sensíveis para pedir um retorno.
+            do caso ou dados sensíveis para pedir um retorno.
           </p>
         </section>
 

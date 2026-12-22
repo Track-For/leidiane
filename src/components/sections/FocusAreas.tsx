@@ -94,8 +94,8 @@ export function FocusAreas() {
   return (
     <section id="focos" className="section focus-section">
       <div className="site-container">
-        <SectionLabel>O que pode estar pesando</SectionLabel>
-        <SplitHeading className="section-title">Para quem vive, lidera e empreende longe de casa</SplitHeading>
+        <SectionLabel>Áreas de atuação</SectionLabel>
+        <SplitHeading className="section-title">Direito para os momentos que transformam a família</SplitHeading>
 
         <div className="focus-layout">
           <div

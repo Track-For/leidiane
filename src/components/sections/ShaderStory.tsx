@@ -15,16 +15,16 @@ const CardRiseShader = dynamic(() => import("@/components/webgl/CardRiseShader")
 
 const perspectives = [
   {
-    title: "Solidão longe de casa",
-    text: "Mesmo cercada de pessoas, viver fora pode trazer saudade, desenraizamento e a sensação de que ninguém compreende por inteiro o que você atravessa",
+    title: "Mudanças na família",
+    text: "Divórcio, guarda e convivência envolvem decisões importantes. Uma orientação clara ajuda a compreender os próximos passos.",
   },
   {
-    title: "Crise do guerreiro",
-    text: "A persona que ajuda você a dar conta de tudo também pode afastá-la de si, alimentar a exaustão e abrir caminho para o burnout",
+    title: "Responsabilidades compartilhadas",
+    text: "Questões de pensão e cuidado com os filhos merecem atenção à realidade de cada família e aos direitos envolvidos.",
   },
   {
-    title: "Liderar pessoas, não só processos",
-    text: "Processos pedem organização. Pessoas pedem presença, escuta e comunicação clara, inclusive na hora de posicionar sua marca e vender",
+    title: "Histórias e patrimônio",
+    text: "O inventário exige organização e orientação. Cada sucessão é acompanhada com atenção às suas particularidades.",
   },
 ] as const;
 
@@ -101,7 +101,7 @@ export function ShaderStory() {
         // Start below the stage: no CSS transform to compound with GSAP's yPercent.
         .fromTo(".story-wash", { y: 0, yPercent: 0 }, { yPercent: -100, duration: 1.65 }, 0.2)
         .addLabel("colorFilled", 1.85)
-        .fromTo(".story-highlight", { backgroundSize: "0% 100%", color: "#292c27" },
+        .fromTo(".story-highlight", { backgroundSize: "0% 100%", color: "#302b23" },
           { backgroundSize: "100% 100%", color: "#fffaf3", duration: 0.45 }, "colorFilled+=0.25")
         .fromTo(".story-intro", { filter: "blur(0px)", scale: 1, opacity: 1 },
           { filter: `blur(${desktop ? 12 : 7}px)`, scale: 0.94, opacity: 0.22, duration: 0.8 }, 2.9);
@@ -131,18 +131,18 @@ export function ShaderStory() {
       <div ref={stage} className="story-stage">
         <div className="story-wash" aria-hidden="true" />
         <div className="story-intro">
-          <p className="story-eyebrow">Quando sobreviver vira personagem</p>
+          <p className="story-eyebrow">Coragem para recomeçar</p>
           <h2 id="shader-story-title">
-            Quando ser forte{" "}
+            Quando a vida{" "}
             <span className="story-inline-media" aria-hidden="true">
               <Image src={media.portrait.src} alt="" fill sizes="(max-width: 900px) 70px, 120px" />
             </span>{" "}
-            vira um papel, é hora de{" "}
-            <span className="story-highlight">voltar{" "}
+            muda, é hora de{" "}
+            <span className="story-highlight">dar{" "}
               <span className="story-inline-media story-inline-media--wide" aria-hidden="true">
                 <Image src={media.optional.src} alt="" fill sizes="(max-width: 900px) 90px, 150px" />
               </span>{" "}
-              para si
+              o próximo passo
             </span>
           </h2>
         </div>

@@ -1,20 +1,14 @@
 export const profile = {
-  displayName: "Viviane Barbosa",
-  fullName: "[NOME COMPLETO]",
-  profession: "Psicóloga",
-  crp: "[CRP]",
-  audience: "brasileiras no exterior e mulheres empreendedoras",
-  approach: "Psicoterapia e mentoria",
-  hours: "[HORÁRIOS]",
-  bio: "Viver fora do país pode intensificar a solidão, a ansiedade e a sensação de não pertencer. Na psicoterapia, você encontra espaço para nomear essas experiências, atravessar crises e reconstruir segurança sem precisar abandonar quem você é para se adaptar",
-  mentoringBio:
-    "Na Mentoria de Comunicação, acompanho mulheres empreendedoras que querem se posicionar, liderar pessoas, não apenas gerenciar processos, e comunicar o valor do próprio trabalho para vender mais sem vestir uma persona",
-  education: "[FORMAÇÃO]",
+  "displayName": "Leidiane Nogueira",
+  "fullName": "Leidiane Nogueira",
+  "profession": "Advogada",
+  "oab": "[OAB]",
+  "audience": "pessoas e famílias em momentos de mudança",
+  "approach": "Direito de Família e Sucessões",
+  "hours": "Atendimento com agendamento",
+  "bio": "Por muito tempo, achei que precisava estar pronta para começar. Mas entendi, na pele, que não se trata de estar pronta. Se trata de ter coragem de ir, mesmo com o coração ainda duvidando. Minha história é feita de recomeços, presença e verdade.",
+  "practiceBio": "Essa trajetória também faz parte da forma como exerço a advocacia: com atenção à história de cada pessoa, escuta e clareza. Atuo em Direito de Família e Sucessões, orientando sobre divórcio, pensão, guarda, visitas e inventário.",
+  "education": "[FORMAÇÃO]"
 } as const;
 
-export const profileLinks = {
-  whatsapp: "[WHATSAPP]",
-  email: "[E-MAIL]",
-  instagram: "[INSTAGRAM]",
-  scheduling: "[LINK DE AGENDAMENTO]",
-} as const;
+export const profileLinks = { whatsapp: "+55 (62) 98424-5975", email: "leidianelc@hotmail.com", instagram: "https://www.instagram.com/adv.leidianenogueira/", scheduling: "[LINK DE AGENDAMENTO]" } as const;

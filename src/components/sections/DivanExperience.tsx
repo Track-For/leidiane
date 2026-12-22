@@ -1,17 +1,14 @@
 "use client";
 
-import Image from "next/image";
+
 import { useRef } from "react";
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 
 const contours = [
-  "M130 530 C105 410 76 287 60 180 C45 100 140 83 237 92 C400 88 514 140 617 251 C710 342 804 355 945 382",
-  "M65 165 C140 168 179 222 208 300 C231 368 237 468 246 550 L130 530",
-  "M243 465 C260 395 400 367 556 370 C839 368 1120 395 1334 426 C1427 442 1475 466 1481 502 C1488 565 1496 590 1469 614 C1398 658 1315 686 1232 695 C1015 686 743 627 484 592 L260 558 C239 554 235 505 243 465 Z",
-  "M244 467 C522 494 798 532 1067 559 C1187 577 1247 579 1314 561 C1387 543 1453 524 1481 502",
-  "M130 530 C454 590 796 636 1190 696 C1299 710 1399 661 1470 614 L1473 650 C1387 699 1298 735 1190 731 L151 575 Z",
-  "M132 538 L108 719 Q113 727 126 721 L161 575 M1190 697 L1209 922 Q1219 934 1233 924 L1239 726 M1436 669 L1480 799 Q1491 805 1497 796 L1473 648 M458 622 L462 666 L476 667 L481 626",
-  "M208 300 C220 345 224 383 226 407 M304 122 C384 144 411 234 416 369 M457 151 C505 202 522 284 530 370",
+  "M768 180 L768 800 M560 810 L976 810 M630 850 L906 850",
+  "M360 330 Q768 200 1176 330 M768 180 L730 230 L806 230 Z",
+  "M400 320 L260 580 L540 580 Z M260 580 Q400 770 540 580",
+  "M1136 320 L996 580 L1276 580 Z M996 580 Q1136 770 1276 580",
 ];
 
 export function DivanExperience() {
@@ -54,22 +51,22 @@ export function DivanExperience() {
     <section ref={root} id="abordagem" className="divan-section" aria-labelledby="divan-title">
       <div className="divan-stage site-container">
         <header className="divan-heading">
-          <p className="divan-eyebrow">Um espaço para você</p>
-          <h2 id="divan-title">O cuidado começa<br />com espaço para ser.</h2>
+          <p className="divan-eyebrow">Escuta e orientação</p>
+          <h2 id="divan-title">Cada história merece<br />atenção e clareza.</h2>
           <span className="divan-scroll-hint">Role para dar forma a esse encontro</span>
         </header>
         <div className="divan-composition">
-          <figure className="divan-visual" aria-label="Um divã que ganha forma e cor, símbolo de um espaço de escuta">
-            <Image className="divan-photo" src="/images/therapy-divan.webp" alt="Divã de linho verde-sálvia com estrutura de madeira" width={1536} height={1024} sizes="(max-width: 900px) 94vw, 60vw" />
+          <figure className="divan-visual" aria-label="Uma balança ganha forma antes de apresentar Leidiane Nogueira">
+            <video className="divan-photo" src="/videos/WhatsApp Video 2026-11-17 at 07.38.44.mp4" poster="/images/Leidiane Perfil.png" controls playsInline preload="none" aria-label="Vídeo de Leidiane Nogueira" />
             <svg className="divan-lines" viewBox="0 0 1536 1024" fill="none" aria-hidden="true">
               {contours.map((d) => <path key={d} d={d} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
           </figure>
           <div className="divan-information">
-            <p className="divan-eyebrow">A terapia, no seu ritmo</p>
-            <h3>Um cuidado que escuta antes de orientar</h3>
-            <p>Sem fórmulas prontas ou a expectativa de que você precise ser forte o tempo inteiro. O encontro parte da sua história, do seu contexto e do que hoje pede atenção</p>
-            <ul><li>Escuta atenta à sua história</li><li>Espaço para acolher o que sente</li><li>Tempo para construir novos sentidos</li></ul>
+            <p className="divan-eyebrow">Direito de Família e Sucessões</p>
+            <h3>Uma advocacia que começa pela escuta</h3>
+            <p>Cada família tem uma história e cada decisão merece cuidado. O atendimento parte da sua realidade para esclarecer possibilidades e orientar os próximos passos.</p>
+            <ul><li>Escuta atenta à sua história</li><li>Clareza sobre as possibilidades</li><li>Atenção em cada etapa</li></ul>
           </div>
         </div>
       </div>

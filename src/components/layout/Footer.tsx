@@ -6,7 +6,7 @@ import { getConfiguredValue } from "@/lib/content";
 
 export function Footer() {
   const professionalName = getConfiguredValue(profile.fullName) ?? profile.displayName;
-  const crp = getConfiguredValue(profile.crp);
+  const crp = getConfiguredValue(profile.oab);
   const email = getConfiguredValue(profileLinks.email);
 
   return (
@@ -14,7 +14,7 @@ export function Footer() {
       <div className="site-container footer-grid">
         <div className="footer-brand">
           <strong>{profile.displayName}</strong>
-          <span>{crp ? `${professionalName} | ${crp}` : `${profile.profession} · Atendimento online`}</span>
+          <span>{crp ? `${professionalName} | ${crp}` : `${profile.profession} · Atendimento presencial e on-line`}</span>
         </div>
         <div className="footer-contact">
           {email ? <span>{email}</span> : null}

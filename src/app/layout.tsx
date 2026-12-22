@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
     default: siteConfig.title,
-    template: "%s | Viviane Barbosa",
+    template: "%s | Leidiane Nogueira",
   },
   description: siteConfig.description,
   applicationName: siteConfig.alternateName,

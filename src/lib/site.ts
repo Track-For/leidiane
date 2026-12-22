@@ -1,23 +1,12 @@
 export const siteConfig = {
-  name: "Viviane Barbosa",
-  alternateName: "Viviane Barbosa Psicologia",
-  title: "Psicóloga online para brasileiras no exterior | Viviane Barbosa",
-  description:
-    "Psicoterapia online em português para brasileiras no exterior: acolhimento para solidão, ansiedade e burnout. Mentoria de comunicação para empreendedoras.",
+  name: "Leidiane Nogueira",
+  alternateName: "Leidiane Nogueira Advocacia",
+  title: "Leidiane Nogueira | Direito de Família e Sucessões",
+  description: "Advogada em Direito de Família e Sucessões. Divórcio, pensão, guarda, visitas e inventário. Atendimento presencial e on-line. (62) 98424-5975.",
   language: "pt-BR",
   locale: "pt_BR",
-  themeColor: "#f5f1eb",
-  keywords: [
-    "psicóloga online para brasileiras no exterior",
-    "psicoterapia online em português",
-    "terapia para brasileiras no exterior",
-    "solidão morando fora do país",
-    "crise de ansiedade no exterior",
-    "burnout e crise do guerreiro",
-    "mentoria de comunicação para empreendedoras",
-    "posicionamento para mulheres empreendedoras",
-    "liderança e comunicação para mulheres",
-  ],
+  themeColor: "#ffffff",
+  keywords: ["Leidiane Nogueira", "advogada", "Direito de Família", "Sucessões", "divórcio", "pensão", "guarda", "visitas", "inventário"],
 } as const;
 
 function withProtocol(value: string) {

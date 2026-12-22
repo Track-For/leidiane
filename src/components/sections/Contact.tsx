@@ -25,7 +25,7 @@ type ContactFormData = z.infer<typeof contactSchema>;
 export function Contact() {
   const whatsapp = getConfiguredValue(profileLinks.whatsapp);
   const email = getConfiguredValue(profileLinks.email);
-  const hours = getConfiguredValue(profile.hours) ?? "Horários combinados de acordo com seu fuso";
+  const hours = getConfiguredValue(profile.hours) ?? "Atendimento com agendamento";
   const [status, setStatus] = useState<"idle" | "placeholder" | "ready">("idle");
   const {
     register,
@@ -44,7 +44,7 @@ export function Contact() {
   const submit = async (data: ContactFormData) => {
     const message = [
       `Olá, meu nome é ${data.name}.`,
-      "Tenho interesse em psicoterapia ou mentoria de comunicação.",
+      "Gostaria de agendar uma consulta em Direito de Família e Sucessões.",
       `Meu contato: ${data.contact}.`,
       data.message ? `Mensagem: ${data.message}` : "",
     ]
@@ -66,9 +66,9 @@ export function Contact() {
       <div className="site-container contact-layout">
         <div className="contact-copy">
           <SectionLabel>Primeiro contato</SectionLabel>
-          <h2>Conte onde você está e o que procura</h2>
+          <h2>Vamos conversar sobre seu próximo passo</h2>
           <p>
-            Informe seu país, fuso horário e se busca psicoterapia ou mentoria. Nenhuma informação clínica precisa ser compartilhada aqui
+            Informe brevemente o assunto e se prefere atendimento presencial ou on-line. Documentos e detalhes do caso podem ser apresentados na consulta.
           </p>
 
           <ul className="contact-details">
@@ -86,7 +86,7 @@ export function Contact() {
             ) : null}
             <li>
               <Laptop aria-hidden="true" size={19} strokeWidth={1.5} />
-              <span>Encontros em português, onde você estiver</span>
+              <span>Atendimento presencial e on-line</span>
             </li>
             <li>
               <Clock3 aria-hidden="true" size={19} strokeWidth={1.5} />

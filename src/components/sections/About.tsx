@@ -10,7 +10,7 @@ import { getConfiguredValue } from "@/lib/content";
 export function About() {
   const facts = [
     { label: "Profissional", value: getConfiguredValue(profile.fullName) ?? profile.displayName },
-    { label: "Registro", value: getConfiguredValue(profile.crp) },
+    { label: "Registro", value: getConfiguredValue(profile.oab) },
     { label: "Formação", value: getConfiguredValue(profile.education) },
   ].filter((fact): fact is { label: string; value: string } => Boolean(fact.value));
 
@@ -19,7 +19,7 @@ export function About() {
       <div className="site-container about-grid">
         <div className="about-heading">
           <SplitHeading className="section-title">
-            Longe do país, você não precisa se afastar de si
+            Minha coragem me trouxe até aqui
           </SplitHeading>
         </div>
 
@@ -39,18 +39,18 @@ export function About() {
               </div>
             </ImageReveal>
             <figcaption className="media-caption">
-              <span>Retrato conceitual</span>
-              <small>Imagem de referência para a identidade visual</small>
+              <span>Leidiane Nogueira</span>
+              <small>Advogada · Família e Sucessões</small>
             </figcaption>
           </figure>
         </div>
 
         <Reveal className="about-copy" delay={0.08}>
           <p className="about-copy__lead">
-            Mudar de país transforma rotina, vínculos e a forma como você se reconhece
+            Recomeços fazem parte da minha história. E cada história merece ser ouvida.
           </p>
           <p>{profile.bio}</p>
-          <p>{profile.mentoringBio}</p>
+          <p>{profile.practiceBio}</p>
           <dl className="profile-facts">
             {facts.map((fact) => (
               <div key={fact.label}>

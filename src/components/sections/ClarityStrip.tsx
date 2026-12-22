@@ -5,18 +5,18 @@ import { profile } from "@/data/profile";
 const items = [
   {
     icon: Globe2,
-    title: "Brasileiras no exterior",
-    detail: "Acolhimento para solidão, ansiedade e adaptação",
+    title: "Família e Sucessões",
+    detail: "Divórcio, pensão, guarda, visitas e inventário",
   },
   {
     icon: MessagesSquare,
-    title: "Mentoria para empreendedoras",
-    detail: "Comunicação, posicionamento e vendas com autenticidade",
+    title: "Presencial e on-line",
+    detail: "Atendimento com agendamento",
   },
   {
     icon: ShieldCheck,
-    title: "Um espaço que fala sua língua",
-    detail: `Escuta qualificada para ${profile.audience}`,
+    title: "Escuta e clareza",
+    detail: `Orientação jurídica para ${profile.audience}`,
   },
 ] as const;
 

@@ -1,7 +1,6 @@
 export const onlineAttendance = {
-  title: "Um encontro no seu espaço",
-  summary: "Acolhimento em português, no conforto da sua casa e com atenção ao seu fuso horário",
-  detail:
-    "Você escolhe um lugar tranquilo; antes do primeiro encontro, recebe as orientações e combina o horário que faz sentido para sua rotina",
-  meta: "Horários por fuso",
+  "title": "Presença, mesmo à distância",
+  "summary": "Atendimento presencial e on-line para conversar sobre sua situação com privacidade",
+  "detail": "No primeiro contato, combinamos o formato, a disponibilidade e as orientações para a consulta.",
+  "meta": "Presencial e on-line"
 } as const;

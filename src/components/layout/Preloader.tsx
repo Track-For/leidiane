@@ -47,7 +47,7 @@ export function Preloader() {
   return (
     <div ref={root} className="preloader" aria-hidden="true">
       <div className="overflow-hidden">
-        <p data-preloader-name>Viviane Barbosa</p>
+        <p data-preloader-name>Leidiane Nogueira</p>
       </div>
       <div className="preloader__track">
         <span data-preloader-line />

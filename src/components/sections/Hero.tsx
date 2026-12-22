@@ -76,18 +76,17 @@ export function Hero() {
             </div>
           </div>
         </ImageReveal>
-        <figcaption>Um ambiente de acolhimento, presença e escuta</figcaption>
+        <figcaption>Leidiane Nogueira · Direito de Família e Sucessões</figcaption>
       </figure>
 
       <div className="site-container hero-grid">
         <div className="hero-copy">
           <p data-hero-eyebrow className="hero-eyebrow">
-            Psicoterapia e mentoria para brasileiras no exterior
+            Direito de Família e Sucessões
           </p>
-          <h1 ref={heading}>Viver longe não precisa significar viver sozinha</h1>
+          <h1 ref={heading}>Recomeçar exige coragem. Decidir pede orientação.</h1>
           <p data-hero-copy className="hero-intro">
-            Acolhimento para lidar com solidão e crises de ansiedade, e mentoria para empreendedoras que querem se
-            posicionar, liderar pessoas e comunicar para vender mais
+            Orientação jurídica em divórcio, pensão, guarda, visitas e inventário, com escuta, clareza e atenção à sua história.
           </p>
           <div data-hero-actions className="hero-actions">
             <ButtonLink href="#contato" showArrow>

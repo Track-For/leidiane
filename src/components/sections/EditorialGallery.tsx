@@ -11,12 +11,11 @@ export function EditorialGallery() {
       <div className="site-container">
         <div className="editorial-gallery__header">
           <SplitHeading id="editorial-gallery-title" className="section-title">
-            Seu espaço para respirar, elaborar e voltar para si
+            Presença e compromisso em cada etapa
           </SplitHeading>
           <Reveal className="editorial-gallery__intro">
             <p>
-              Mesmo do outro lado do mundo, a conversa pode acontecer em um lugar familiar, com calma, privacidade e
-              presença
+              Cada família tem uma história. O atendimento começa pela escuta e pela compreensão do que precisa ser cuidado juridicamente.
             </p>
           </Reveal>
         </div>
@@ -25,19 +24,12 @@ export function EditorialGallery() {
           <figure className="editorial-gallery__item editorial-gallery__item--left">
             <ImageReveal mode="curtain" delay={0.08}>
               <div className="editorial-gallery__frame editorial-gallery__frame--side">
-                <Image
-                  src={media.optional.src}
-                  alt={media.optional.alt}
-                  fill
-                  placeholder="blur"
-                  blurDataURL={media.optional.blurDataURL}
-                  sizes="(max-width: 900px) 100vw, 29vw"
-                />
+                <video src="/videos/WhatsApp Video 2026-11-17 at 07.41.00.mp4" poster="/images/leidiane-video-galeria.jpg" controls playsInline preload="none" aria-label="Leidiane Nogueira em vídeo" style={{ width: "100%", height: "100%", objectFit: "contain", background: "#fcfaf5" }} />
               </div>
             </ImageReveal>
             <figcaption className="media-caption editorial-gallery__caption">
-              <span>Tempo para elaborar</span>
-              <small>Uma pausa para organizar o que sente e encontrar novas palavras</small>
+              <span>Clareza para decidir</span>
+              <small>Orientação para compreender as possibilidades do seu caso</small>
             </figcaption>
           </figure>
 
@@ -55,8 +47,8 @@ export function EditorialGallery() {
               </div>
             </ImageReveal>
             <figcaption className="media-caption editorial-gallery__caption">
-              <span>Presença e conforto</span>
-              <small>Acolhimento em português, com atenção ao seu contexto</small>
+              <span>Trajetória e presença</span>
+              <small>Leidiane Nogueira, na vida e na advocacia</small>
             </figcaption>
           </figure>
 
@@ -64,18 +56,18 @@ export function EditorialGallery() {
             <ImageReveal mode="vertical" delay={0.14}>
               <div className="editorial-gallery__frame editorial-gallery__frame--side">
                 <Image
-                  src={media.hero.src}
-                  alt={media.hero.alt}
+                  src={media.portrait.src}
+                  alt={media.portrait.alt}
                   fill
                   placeholder="blur"
-                  blurDataURL={media.hero.blurDataURL}
+                  blurDataURL={media.portrait.blurDataURL}
                   sizes="(max-width: 900px) 100vw, 29vw"
                 />
               </div>
             </ImageReveal>
             <figcaption className="media-caption editorial-gallery__caption">
-              <span>Seu espaço, no seu ritmo</span>
-              <small>De onde você estiver, a conversa encontra lugar</small>
+              <span>Um passo de cada vez</span>
+              <small>Atendimento presencial e on-line</small>
             </figcaption>
           </figure>
         </div>

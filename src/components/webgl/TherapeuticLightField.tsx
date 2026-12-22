@@ -68,9 +68,9 @@ const fragmentShader = /* glsl */ `
     float veil = exp(-abs(centered.x * 0.72 + centered.y * 0.28 - 0.12 + flow * 0.38) * 3.2);
     float caustic = pow(max(sin((centered.y + secondaryFlow * 0.34) * 9.0 - uTime * 0.13) * 0.5 + 0.5, 0.0), 7.0);
 
-    vec3 cream = vec3(0.961, 0.945, 0.922);
-    vec3 sage = vec3(0.659, 0.698, 0.631);
-    vec3 terracotta = vec3(0.651, 0.427, 0.337);
+    vec3 cream = vec3(1.0, 0.995, 0.98);
+    vec3 sage = vec3(0.91, 0.84, 0.67);
+    vec3 terracotta = vec3(0.71, 0.55, 0.24);
     vec3 color = mix(sage, cream, clarity * 0.82);
     color = mix(color, terracotta, caustic * 0.28 + (1.0 - clarity) * 0.06);
     color += cream * caustic * 0.22;

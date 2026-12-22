@@ -35,7 +35,7 @@ export default function HomePage() {
         <Faq />
         <Contact />
       </ParallaxMain>
-      <JsonLd id="viviane-barbosa-structured-data" data={structuredData} />
+      <JsonLd id="leidiane-nogueira-structured-data" data={structuredData} />
     </>
   );
 }

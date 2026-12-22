@@ -13,7 +13,7 @@ export function createSocialCard() {
           position: "relative",
           overflow: "hidden",
           background: siteConfig.themeColor,
-          color: "#292c27",
+          color: "#302b23",
           padding: "72px 82px",
           fontFamily: "Georgia, serif",
         }}
@@ -26,7 +26,7 @@ export function createSocialCard() {
             borderRadius: 999,
             right: -85,
             top: -115,
-            background: "#a8b2a1",
+            background: "#e8d7ac",
             opacity: 0.72,
           }}
         />
@@ -38,7 +38,7 @@ export function createSocialCard() {
             borderRadius: 999,
             right: 150,
             bottom: -125,
-            background: "#a66d56",
+            background: "#967023",
             opacity: 0.9,
           }}
         />
@@ -61,19 +61,19 @@ export function createSocialCard() {
               textTransform: "uppercase",
             }}
           >
-            <span style={{ width: 54, height: 1, background: "#a66d56" }} />
-            Psicoterapia online em português
+            <span style={{ width: 54, height: 1, background: "#967023" }} />
+            Direito de Família e Sucessões
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <div style={{ display: "flex", fontSize: 72, lineHeight: 1.02, letterSpacing: "-0.035em" }}>
-              Viver longe não precisa significar viver sozinha
+              Recomeçar exige coragem. Decidir pede orientação.
             </div>
-            <div style={{ display: "flex", fontFamily: "Arial, sans-serif", fontSize: 23, color: "#50564f" }}>
-              Acolhimento para brasileiras no exterior
+            <div style={{ display: "flex", fontFamily: "Arial, sans-serif", fontSize: 23, color: "#655d50" }}>
+              Atendimento presencial e on-line
             </div>
           </div>
           <div style={{ display: "flex", fontFamily: "Arial, sans-serif", fontSize: 25, fontWeight: 700 }}>
-            Viviane Barbosa · Psicóloga
+            Leidiane Nogueira · Advogada
           </div>
         </div>
       </div>

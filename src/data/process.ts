@@ -1,17 +1,14 @@
 export const processSteps = [
   {
-    title: "Primeiro contato",
-    description:
-      "Você conta se busca psicoterapia ou mentoria e informa sua cidade, país e fuso horário",
+    "title": "Primeiro contato",
+    "description": "Entre em contato pelo WhatsApp e informe, de forma breve, o assunto sobre o qual precisa de orientação."
   },
   {
-    title: "Combinados do atendimento",
-    description:
-      "Horário, frequência, formato e demais informações são alinhados com transparência antes do início",
+    "title": "Agendamento da consulta",
+    "description": "Alinhamos disponibilidade, formato presencial ou on-line e informações sobre a consulta."
   },
   {
-    title: "Início do acompanhamento",
-    description:
-      "A primeira conversa ajuda a compreender sua busca e a construir os próximos passos em conjunto",
-  },
+    "title": "Orientação e próximos passos",
+    "description": "Sua situação é analisada individualmente, com esclarecimento das possibilidades e dos próximos passos."
+  }
 ] as const;
